@@ -1,5 +1,4 @@
 {
-    "version": "1",
     "name": "html_inspector/html_inspector",
     "description": "Fast HTML parser extension written in C",
     "homepage": "https://github.com/Jumping-Beaver/HTML_Inspector_for_PHP",
